@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Egg Bites - Luxury Handcrafted Chocolates</title>
+    <style>
+        /* Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #f5ebe0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            color: #333;
+            line-height: 1.8;
+            letter-spacing: 0.01em;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.01em;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        p {
+            font-size: 1.125rem;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            width: 100%;
+        }
+
+        .hero-section img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Products Section */
+        .products-section {
+            padding: 5rem 1rem;
+            background-color: #f5ebe0;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-12 {
+            margin-bottom: 3rem;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 0.5rem;
+        }
+
+        .mb-6 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mb-8 {
+            margin-bottom: 2rem;
+        }
+
+        .mt-6 {
+            margin-top: 1.5rem;
+        }
+
+        .mt-12 {
+            margin-top: 3rem;
+        }
+
+        .color-primary {
+            color: #4a3728;
+        }
+
+        .color-secondary {
+            color: #6b5542;
+        }
+
+        .color-light {
+            color: #e8d5c4;
+        }
+
+        .color-cream {
+            color: #f5ebe0;
+        }
+
+        .products-section h2 {
+            color: #4a3728;
+        }
+
+        .products-section > div > div:first-child p {
+            color: #6b5542;
+            max-width: 48rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .product-item h3 {
+            color: #4a3728;
+        }
+
+        .product-item p {
+            color: #6b5542;
+            font-size: 0.875rem;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 5rem 1rem;
+            background-color: #e8d5c4;
+        }
+
+        .about-container {
+            max-width: 56rem;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            color: #4a3728;
+        }
+
+        .about-section p {
+            color: #6b5542;
+            font-size: 1.125rem;
+        }
+
+        .price-badge {
+            background-color: #4a3728;
+            color: #f5ebe0;
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+        }
+
+        .price-badge p {
+            font-size: 1.875rem;
+            color: #f5ebe0;
+        }
+
+        .price-highlight {
+            color: #f9a825;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 5rem 1rem;
+            background-color: #4a3728;
+            color: #f5ebe0;
+        }
+
+        .contact-container {
+            max-width: 72rem;
+            margin: 0 auto;
+        }
+
+        .contact-section h2 {
+            color: #f5ebe0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-item {
+            text-align: center;
+        }
+
+        .icon-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 4rem;
+            height: 4rem;
+            background-color: #f9a825;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+
+        .icon-circle svg {
+            width: 2rem;
+            height: 2rem;
+            stroke: #4a3728;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .contact-item h3 {
+            color: #f5ebe0;
+        }
+
+        .contact-item p {
+            color: #e8d5c4;
+        }
+
+        .order-button {
+            display: inline-block;
+            background-color: #f9a825;
+            color: #4a3728;
+            padding: 1rem 3rem;
+            border-radius: 9999px;
+            font-size: 1.25rem;
+            text-decoration: none;
+            transition: background-color 0.3s;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+        }
+
+        .order-button:hover {
+            background-color: #fbc02d;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: #e8d5c4;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(5, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 767px) {
+            h2 {
+                font-size: 2rem;
+            }
+
+            .price-badge p {
+                font-size: 1.5rem;
+            }
+
+            .order-button {
+                font-size: 1rem;
+                padding: 0.875rem 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <img src="C:\Users\sean\Desktop\website\ilovepdf_pages-to-jpg\ONLY_page-0001.jpg" alt="Luxury chocolate eggs bites">
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="text-center mb-12">
+                <h2 class="mb-4">Our Delicious Flavors</h2>
+                <p>
+                    Each chocolate egg bite is handcrafted with premium ingredients and coated with exquisite toppings
+                </p>
+            </div>
+            
+            <div>
+                <img src="C:\Users\sean\Desktop\website\ilovepdf_pages-to-jpg\ONLY_page-0002.jpg" alt="Chocolate varieties - Cinnamon Dream, Snow Dust, Almond Crush, Chocolate Rain, Crispy Delight">
+            </div>
+
+            <div class="product-grid">
+                <div class="product-item text-center">
+                    <h3 class="mb-2">Cinnamon Dream</h3>
+                    <p>Warm cinnamon coating with a hint of spice</p>
+                </div>
+                <div class="product-item text-center">
+                    <h3 class="mb-2">Snow Dust</h3>
+                    <p>Powdered sugar perfection, light and sweet</p>
+                </div>
+                <div class="product-item text-center">
+                    <h3 class="mb-2">Almond Crush</h3>
+                    <p>Crunchy almond pieces for extra texture</p>
+                </div>
+                <div class="product-item text-center">
+                    <h3 class="mb-2">Chocolate Rain</h3>
+                    <p>Double chocolate indulgence with sprinkles</p>
+                </div>
+                <div class="product-item text-center">
+                    <h3 class="mb-2">Crispy Delight</h3>
+                    <p>Golden crispy rice for a delightful crunch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            <h2 class="mb-6">Limited Time Offer</h2>
+            <p class="mb-8">
+                Indulge in our luxurious chocolate egg bites, crafted with the finest ingredients. 
+                Each piece is a perfect blend of rich chocolate and premium toppings, creating an 
+                unforgettable taste experience.
+            </p>
+            <div class="price-badge">
+                <p>Only <span class="price-highlight">₱10</span> per piece</p>
+            </div>
+            <p class="mt-6 italic">
+                Don't miss out on this exclusive offer!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2 class="text-center mb-12">Order Now</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mb-2">Call Us</h3>
+                    <p>09661364789</p>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <h3 class="mb-2">Email</h3>
+                    <p>chocolateeggbites@gmail.com</p>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="icon-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="mb-2">Location</h3>
+                    <p>Near Universal Colleges of Paranaque</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="https://www.facebook.com/profile.php?id=61580129586002" target="_blank" rel="noopener noreferrer" class="order-button">
+                    ORDER NOW
+                </a>
+            </div>
+
+            <div class="footer">
+                <p>© 2025 Chocolate Egg Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
